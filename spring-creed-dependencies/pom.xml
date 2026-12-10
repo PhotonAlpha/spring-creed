@@ -7,12 +7,13 @@
 
     <groupId>com.ethan</groupId>
     <artifactId>spring-creed-dependencies</artifactId>
-    <version>${spring-creed-dependencies.version}</version>
+    <!-- 平台版本：固定值，不使用 ${revision}。
+         spring-creed-parent 以本 BOM 为 parent，root 再以 spring-creed-parent 为 parent，
+         parent 坐标在解析 properties 之前就要确定，所以必须是字面量。 -->
+    <version>1.0.0</version>
     <packaging>pom</packaging>
 
     <properties>
-        <spring-creed-dependencies.version>1.0.0</spring-creed-dependencies.version>
-
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>

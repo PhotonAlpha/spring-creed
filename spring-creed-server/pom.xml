@@ -17,8 +17,6 @@
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-
-        <spring.boot.version>3.2.4</spring.boot.version>
     </properties>
 
     <dependencies>
@@ -80,7 +78,7 @@
             <plugin>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-maven-plugin</artifactId>
-                <version>${spring.boot.version}</version> <!-- 如果 spring.boot.version 版本修改，则这里也要跟着修改 -->
+                <!-- 版本由 spring-creed-parent 的 pluginManagement 管理，跟随 BOM 中的 spring.boot.version -->
                 <configuration>
 <!--                    <fork>true</fork>-->
                     <layout>ZIP</layout>
